@@ -8,7 +8,7 @@
 
 •	Po każdej turze (po upłynięciu czasu lub zatwierdzeniu kombinacji) wyświetlona zostaje podpowiedź mówiąca o ilości poprawnie ułożonych kul lub o ilości poprawnych kolorów w rzędzie.
 
-•	Czerwona emotikona oznacza że w kombinacji jest kolor, który nie występuje w szyfrze.
+•	Czerwona emotikona oznacza, że jeden z kolorów nie występuje w kombinacji.
 
 •	Żółta emotikona oznacza, że w kombinacji znajduje poprawny kolor ale nie jest na swoim miejscu.
 
